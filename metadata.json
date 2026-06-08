@@ -1,0 +1,6 @@
+{
+  "name": "Subject Prep and Exam System",
+  "description": "An offline educational prep system covering Physics, Chemistry, Mathematics, Biology, Agriculture, and Education with interactive books, practice MCQs, and a dedicated simulation exam engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
